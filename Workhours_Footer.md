@@ -8,3 +8,7 @@ Work Hours
 * 3,5h
 * Tahvo, Jenni, Adrian
 * The remaining tasks
+
+1.2.2022
+* 1 hour of work on branch 'refactor_search_to_class' (task 5, issue 8)
+* Tahvo
