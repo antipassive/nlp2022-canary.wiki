@@ -12,3 +12,8 @@ Work Hours
 1.2.2022
 * 1 hour of work on branch 'refactor_search_to_class' (task 5, issue 8)
 * Tahvo
+
+2.2.2022
+* 5 minutes
+* Adrian
+* Week 2, task 4
