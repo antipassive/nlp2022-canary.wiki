@@ -17,3 +17,8 @@ Work Hours
 * 5 minutes
 * Adrian
 * Week 2, task 4
+
+2.2.2022
+* 1,5 hours
+* Tahvo
+* Completed task 5 of week 2 by merging branch 'refactor_search_to_class'
