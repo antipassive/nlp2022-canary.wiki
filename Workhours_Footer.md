@@ -22,3 +22,8 @@ Work Hours
 * 1,5 hours
 * Tahvo
 * Completed task 5 of week 2 by merging branch 'refactor_search_to_class'
+
+6.2.2022
+* 2 hours
+* Tahvo
+* Simplified some nested if-statements in UI code
