@@ -27,3 +27,8 @@ Work Hours
 * 2 hours
 * Tahvo
 * Simplified some nested if-statements in UI code
+
+8.2.2022
+* 1 hour
+* Adrian
+* Implemented tfidf and cosine similarity
