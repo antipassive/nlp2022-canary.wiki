@@ -32,3 +32,18 @@ Work Hours
 * 1 hour
 * Adrian
 * Implemented tfidf and cosine similarity
+
+8.2.2022
+* 1 hour
+* Adrian, Tahvo
+* Tried to find out how to refine search
+
+8.2.2022
+* 2.5 hours
+* Adrian, Jenni, Tahvo
+* Implemented a refinement to search options
+
+8.2.2022
+* 1 hour
+* Tahvo
+* Document titles are now parsed and printed correctly
