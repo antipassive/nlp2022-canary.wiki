@@ -47,3 +47,8 @@ Work Hours
 * 1 hour
 * Tahvo
 * Document titles are now parsed and printed correctly
+
+14.2.2022
+* 5 hours
+* Adrian, Jenni, Tahvo
+* Implemented a web UI
