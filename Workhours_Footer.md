@@ -52,3 +52,15 @@ Work Hours
 * 5 hours
 * Adrian, Jenni, Tahvo
 * Implemented a web UI
+
+22.2.2022
+* 2 hours
+* Adrian, Jenni, Tahvo
+* Wondering what we should use the search engine for
+
+2.3.2022
+* 6 hours
+* Adrian, Jenni, Tahvo
+* We made the web UI compare Wikipedia articles by size.
+  Indexing and searching functionalities were dropped for a while, until
+  we learned of a good use case.
