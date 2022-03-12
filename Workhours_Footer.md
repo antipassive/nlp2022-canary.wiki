@@ -64,3 +64,9 @@ Work Hours
 * We made the web UI compare Wikipedia articles by size.
   Indexing and searching functionalities were dropped for a while, until
   we learned of a good use case.
+
+10.3.2022
+* 5 hours
+* Adrian, Jenni, Tahvo
+* The web UI now shows search results from both Boolean and TF-IDF searches.
+  Wikipedia article analysis is not integrated into the web UI at the moment.
